@@ -408,12 +408,12 @@ export default function Navbar() {
         <Link to="/" style={{ textDecoration: 'none', color: 'inherit', display: 'flex', flexShrink: 0 }}>
           <div className="navbar-brand-container">
             <div className="navbar-logo">
-              <img src="/assets/chennai_profiles.png" alt="Chennai Profiles Logo" 
+              <img src="/assets/chennai_profiles.png" alt="MarryMe Matrimony Logo"
                 onError={(e) => { e.target.style.display = 'none'; }} />
             </div>
             <div className="navbar-brand-text">
-              <div className="navbar-brand-title">Chennai</div>
-              <div className="navbar-brand-subtitle">Profiles</div>
+              <div className="navbar-brand-title">MarryMe</div>
+              <div className="navbar-brand-subtitle">Matrimony</div>
             </div>
           </div>
         </Link>
